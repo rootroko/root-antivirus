@@ -1,4 +1,4 @@
-<img width="1224" height="824" alt="Ekran görüntüsü 2026-12-06 100825" src="https://github.com/user-attachments/assets/dd09727b-ffb1-4566-a758-1d27a17fbfc4" />
+
 ***English***
 
 root is a personal-project antivirus written in Python (CustomTkinter). It inspects files statically (it never executes them) and scores them with heuristics.
@@ -90,3 +90,5 @@ assets/       resimler
 Sınırlamalar
 
 root bir hobi projesidir ve Microsoft Defender gibi tam bir antivirüsün yerine geçmez. Tespiti sezgisel yöntemlere ve çok küçük bir hash listesine dayanır, bu yüzden yanlış alarm verebilir ve tehditleri kaçırabilir. Bir şeyi silmeden önce bulguları kontrol et. Kullanım riski sana aittir.
+
+<img width="1224" height="824" alt="Ekran görüntüsü 2026-12-06 100825" src="https://github.com/user-attachments/assets/dd09727b-ffb1-4566-a758-1d27a17fbfc4" />
